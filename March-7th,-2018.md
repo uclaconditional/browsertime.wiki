@@ -1,4 +1,4 @@
-# BrowserTime: March 7th, 2018
+# March 7th, 2018
 
 ## What is ES2015?
 ### Let + Const
